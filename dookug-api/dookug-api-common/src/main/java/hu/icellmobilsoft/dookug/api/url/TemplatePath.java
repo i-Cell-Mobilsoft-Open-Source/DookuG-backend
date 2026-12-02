@@ -28,6 +28,12 @@ package hu.icellmobilsoft.dookug.api.url;
 public class TemplatePath extends ServicePath {
 
     /**
+     * Private constructor to prevent instantiation
+     */
+    private TemplatePath() {
+    }
+
+    /**
      * {@value #TEST_DOCUMENT_STORED_TEMPLATE}
      */
     public static final String TEST_DOCUMENT_STORED_TEMPLATE = TEST_DOCUMENT + STORED_TEMPLATE;

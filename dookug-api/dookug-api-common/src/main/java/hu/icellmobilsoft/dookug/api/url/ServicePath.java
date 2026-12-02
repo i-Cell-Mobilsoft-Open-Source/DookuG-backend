@@ -30,6 +30,12 @@ import hu.icellmobilsoft.coffee.dto.url.BaseServicePath;
 public class ServicePath extends BaseServicePath {
 
     /**
+     * Protected constructor to prevent instantiation
+     */
+    protected ServicePath() {
+    }
+
+    /**
      * {@value #TEST}
      */
     public static final String TEST = "/test";

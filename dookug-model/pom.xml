@@ -9,10 +9,6 @@
 	<name>${project.artifactId}</name>
 	<artifactId>dookug-model</artifactId>
 
-	<properties>
-		<hibernate.jpamodelgen.version>6.1.5.Final</hibernate.jpamodelgen.version>
-	</properties>
-
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
@@ -43,14 +39,6 @@
 			<artifactId>jakarta.enterprise.cdi-api</artifactId>
 		</dependency>
 
-		<!--FOR GENERATING JPA METAMODELs -->
-		<dependency>
-			<groupId>org.hibernate.orm</groupId>
-			<artifactId>hibernate-jpamodelgen</artifactId>
-			<version>${hibernate.jpamodelgen.version}</version>
-			<scope>provided</scope>
-		</dependency>
-
 		<dependency>
 			<groupId>org.junit.jupiter</groupId>
 			<artifactId>junit-jupiter</artifactId>
@@ -59,6 +47,21 @@
 
 	<build>
 		<plugins>
+			<plugin>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<configuration>
+					<compilerArgs>
+						<arg>-AfullyAnnotationConfigured=true</arg>
+					</compilerArgs>
+					<annotationProcessorPaths>
+						<path>
+							<groupId>org.hibernate.orm</groupId>
+							<artifactId>hibernate-processor</artifactId>
+							<version>7.4.5.Final</version>
+						</path>
+					</annotationProcessorPaths>
+				</configuration>
+			</plugin>
 			<plugin>
 				<groupId>org.codehaus.mojo</groupId>
 				<artifactId>build-helper-maven-plugin</artifactId>
