@@ -1,0 +1,14 @@
+= v2.4.0
+
+== Changes / updates
+
+* WildFly 39 -> 41 upgrade
+* icell base image upgrade 2.1.0 -> 2.3.0
+* Coffee 2.14.0 -> 3.1.0 upgrade
+* Upgraded java:
+** Runtime 21 -> 25
+** docstore-api compile 11 -> 17
+
+== Migration
+
+Changes are backwards compatible, doesn't need any migration.

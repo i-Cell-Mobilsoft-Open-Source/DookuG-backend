@@ -3,6 +3,7 @@
                  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence/orm
 		  http://xmlns.jcp.org/xml/ns/persistence/orm_2_2.xsd"
                  version="2.2">
+    <access>FIELD</access>
 
     <entity class="hu.icellmobilsoft.dookug.common.model.template.Template"/>
     <entity class="hu.icellmobilsoft.dookug.common.model.template.TemplatePart"/>

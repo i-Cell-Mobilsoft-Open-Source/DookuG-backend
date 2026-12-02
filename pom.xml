@@ -4,7 +4,7 @@
     <parent>
         <groupId>hu.icellmobilsoft.pom</groupId>
         <artifactId>parent-oss-pom</artifactId>
-        <version>1.5.0</version>
+        <version>1.6.1</version>
     </parent>
 
     <groupId>hu.icellmobilsoft.dookug</groupId>
@@ -24,7 +24,7 @@
         <sonar.junit.reportPaths>${surefire.reportsDir}, ${failsafe.reportsDir}</sonar.junit.reportPaths>
         <sonar.jacoco.reportPaths>${jacoco.ut.execution.data.file}, ${jacoco.it.execution.data.file}</sonar.jacoco.reportPaths>
         <version.hu.icellmobilsoft.coffee.ee8>1.16.0</version.hu.icellmobilsoft.coffee.ee8>
-        <version.hu.icellmobilsoft.coffee.ee10>2.14.0</version.hu.icellmobilsoft.coffee.ee10>
+        <version.hu.icellmobilsoft.coffee.ee10>3.1.0</version.hu.icellmobilsoft.coffee.ee10>
         <version.hu.icellmobilsoft.frappee>2.0.0</version.hu.icellmobilsoft.frappee>
     </properties>
 

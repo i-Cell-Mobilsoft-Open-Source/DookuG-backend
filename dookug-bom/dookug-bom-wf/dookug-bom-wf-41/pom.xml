@@ -7,39 +7,39 @@
     </parent>
 
     <name>${project.artifactId}</name>
-    <artifactId>dookug-bom-wf-39</artifactId>
+    <artifactId>dookug-bom-wf-41</artifactId>
     <packaging>pom</packaging>
 
     <properties>
-        <version.org.wildfly.bom.wildfly-ee>39.0.1.Final</version.org.wildfly.bom.wildfly-ee>
+        <version.org.wildfly.bom.wildfly-ee>41.0.1.Final</version.org.wildfly.bom.wildfly-ee>
 
         <!-- from wildfly-ee import-->
-        <version.org.jboss.logging.jboss-logging>3.6.1.Final</version.org.jboss.logging.jboss-logging>
-        <version.commons-io>2.16.1</version.commons-io>
+        <version.org.jboss.logging.jboss-logging>3.6.3.Final</version.org.jboss.logging.jboss-logging>
+        <version.commons-io>2.22.0</version.commons-io>
         <version.commons-collections>3.2.2</version.commons-collections>
         <version.commons-beanutils>1.11.0</version.commons-beanutils>
-        <version.org.hibernate.orm>6.6.40.Final</version.org.hibernate.orm>
+        <version.org.hibernate.orm>7.4.5.Final</version.org.hibernate.orm>
         
-        <version.org.jboss.resteasy>6.2.11.Final</version.org.jboss.resteasy>
+        <version.org.jboss.resteasy>7.0.3.Final</version.org.jboss.resteasy>
 
         <!-- from wildfly-microprofile import-->
-        <version.org.eclipse.microprofile.config>3.1</version.org.eclipse.microprofile.config>
+        <version.org.eclipse.microprofile.config>3.1.1</version.org.eclipse.microprofile.config>
         <version.org.eclipse.microprofile.health>4.0.1</version.org.eclipse.microprofile.health>
-        <version.io.micrometer>1.15.7</version.io.micrometer>
+        <version.io.micrometer>1.16.6</version.io.micrometer>
         <version.org.eclipse.microprofile.openapi>4.1.1</version.org.eclipse.microprofile.openapi>
         <version.io.opentelemetry>1.48.0</version.io.opentelemetry>
         <version.org.eclipse.microprofile.rest.client>4.0</version.org.eclipse.microprofile.rest.client>
 
-        <version.org.apache.kafka>3.5.1</version.org.apache.kafka>
+        <version.org.apache.kafka>4.2.1</version.org.apache.kafka>
         <version.io.smallrye.reactive.smallrye-reactive-messaging-kafka-api>4.35.0</version.io.smallrye.reactive.smallrye-reactive-messaging-kafka-api>
         <version.io.vertx.vertx-core>4.5.32</version.io.vertx.vertx-core>
 
         <!-- from org.wildfly.bom:wildfly-ee-with-tools -->
         <version.com.h2database>2.2.224</version.com.h2database>
-        <version.io.smallrye.config>3.13.4</version.io.smallrye.config>
+        <version.io.smallrye.config>3.17.2</version.io.smallrye.config>
 
         <!-- benne van, de nem a bom-ban -->
-        <version.commons-lang3>3.19.0</version.commons-lang3>
+        <version.commons-lang3>3.20.0</version.commons-lang3>
         <version.com.google.guava.guava>33.0.0-jre</version.com.google.guava.guava>
         <version.io.netty>4.1.137.Final</version.io.netty>
 

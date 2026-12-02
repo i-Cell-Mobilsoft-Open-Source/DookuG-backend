@@ -28,6 +28,12 @@ package hu.icellmobilsoft.dookug.api.url;
 public class DocumentGeneratePath extends ServicePath {
 
     /**
+     * Private constructor to prevent instantiation
+     */
+    private DocumentGeneratePath() {
+    }
+
+    /**
      * {@value #GENERATE}
      */
     public static final String GENERATE = "/generate";

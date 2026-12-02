@@ -39,7 +39,7 @@
             </dependency>
             <dependency>
                 <groupId>hu.icellmobilsoft.dookug</groupId>
-                <artifactId>dookug-bom-wf-39</artifactId>
+                <artifactId>dookug-bom-wf-41</artifactId>
                 <version>${project.version}</version>
                 <type>pom</type>
                 <scope>import</scope>

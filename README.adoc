@@ -20,9 +20,9 @@ Brief overview:
 == Technologies
 
 .Service (jar, war)
-- Java 17+
-- Java EE 10
-- Wildfly 39.0.1.Final
+- Java 21+
+- Java EE 11
+- Wildfly 41.0.1.Final
 
 == Services
 

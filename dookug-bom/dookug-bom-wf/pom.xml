@@ -11,7 +11,7 @@
     <packaging>pom</packaging>
 
     <modules>
-        <module>dookug-bom-wf-39</module>
+        <module>dookug-bom-wf-41</module>
     </modules>
     
 </project>

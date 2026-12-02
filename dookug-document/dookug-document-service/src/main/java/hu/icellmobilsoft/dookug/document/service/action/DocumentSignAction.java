@@ -25,11 +25,8 @@ import java.text.MessageFormat;
 
 import jakarta.enterprise.inject.Model;
 import jakarta.inject.Inject;
-import jakarta.ws.rs.WebApplicationException;
 import jakarta.ws.rs.core.Response;
 import jakarta.ws.rs.core.StreamingOutput;
-
-import com.github.jknack.handlebars.internal.lang3.StringUtils;
 
 import hu.icellmobilsoft.coffee.dto.exception.InvalidParameterException;
 import hu.icellmobilsoft.coffee.dto.exception.enums.CoffeeFaultType;
@@ -39,6 +36,8 @@ import hu.icellmobilsoft.dookug.api.dto.exception.IOExceptionBaseExceptionWrappe
 import hu.icellmobilsoft.dookug.api.rest.document.form.DocumentSignMultipartForm;
 import hu.icellmobilsoft.dookug.engine.pdfbox.signing.SignatureGenerator;
 import hu.icellmobilsoft.dookug.schemas.document._1_0.rest.documentsign.DocumentSignRequest;
+
+import org.apache.commons.lang3.StringUtils;
 
 /**
  * PDF electronic signing action
@@ -92,16 +91,14 @@ public class DocumentSignAction extends BaseDocumentGenerateAction {
     }
 
     private StreamingOutput createDocumentStreamingOutput(DocumentSignRequest request) {
-        return new StreamingOutput() {
-            public void write(OutputStream output) throws IOException, WebApplicationException {
-                try {
-                    // adding signature
-                    signatureGenerator.addDigitalSignatureIfNeeded(output, request.getDigitalSignatureProfile());
-                } catch (BaseException e) {
-                    throw new IOExceptionBaseExceptionWrapper(e);
-                } finally {
-                    signatureGenerator.closeStreams();
-                }
+        return output -> {
+            try {
+                // adding signature
+                signatureGenerator.addDigitalSignatureIfNeeded(output, request.getDigitalSignatureProfile());
+            } catch (BaseException e) {
+                throw new IOExceptionBaseExceptionWrapper(e);
+            } finally {
+                signatureGenerator.closeStreams();
             }
         };
     }
